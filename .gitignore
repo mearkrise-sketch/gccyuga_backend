@@ -6,3 +6,8 @@ coverage/
 dist/
 *.log
 openapi.json
+
+.env
+.env.*
+!.env.example
+*.bak
