@@ -1,0 +1,8 @@
+DROP PROCEDURE IF EXISTS sp_user_get;
+CREATE PROCEDURE sp_user_get(IN p_id CHAR(36))
+BEGIN
+  IF NOT EXISTS (SELECT 1 FROM users WHERE id = p_id) THEN
+    SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'USER_NOT_FOUND: User not found';
+  END IF;
+  SELECT * FROM users WHERE id = p_id;
+END

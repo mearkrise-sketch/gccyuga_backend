@@ -1,0 +1,64 @@
+{
+  "templateSections": [
+    {
+      "num": 1,
+      "title": "Executive summary",
+      "markdown": "Moving {{toIndia}} of {{people}} roles to India saves US${{savingUsdM}} m a year ({{savingPctRounded}}% on roles moved). Recommendation: {{readinessBand}}."
+    },
+    {
+      "num": 2,
+      "title": "Company at a glance",
+      "markdown": "Profile drawn from public sources and sector defaults. India sites recommended: {{sites}}."
+    },
+    {
+      "num": 3,
+      "title": "GCC scope and savings by function",
+      "markdown": "Total people in scope {{people}}; {{toIndia}} to India; annual saving US${{savingUsdM}} m."
+    },
+    {
+      "num": 4,
+      "title": "Savings year by year",
+      "markdown": "Steady-state saving US${{savingUsdM}} m. Year-one ramp is TO VALIDATE."
+    },
+    {
+      "num": 5,
+      "title": "When a GCC makes sense, and why two cities",
+      "markdown": "At {{toIndia}} roles the readiness band is {{readinessBand}} (sites={{sites}})."
+    },
+    {
+      "num": 6,
+      "title": "Ownership options",
+      "markdown": "Ownership model depends on India experience. Scale: {{toIndia}} roles."
+    },
+    {
+      "num": 7,
+      "title": "City pair and set-up",
+      "markdown": "Plan for {{sites}} India site(s). Final pair is TO VALIDATE."
+    },
+    {
+      "num": 8,
+      "title": "Time zones and shifts",
+      "markdown": "Shift allowance applied in the model. Figures: {{toIndia}} roles moving."
+    },
+    {
+      "num": 9,
+      "title": "Bringing the vendor team in-house",
+      "markdown": "No vendor conversion assumed unless flagged in the model. People in scope: {{people}}."
+    },
+    {
+      "num": 10,
+      "title": "36-month roadmap",
+      "markdown": "Build, bring in, scale to {{toIndia}} roles over 36 months. Gates are TO VALIDATE."
+    },
+    {
+      "num": 11,
+      "title": "Risks and safeguards",
+      "markdown": "Data stays in company systems. Scale {{toIndia}} roles; sites {{sites}}."
+    },
+    {
+      "num": 12,
+      "title": "Decision requested",
+      "markdown": "Approve a 3–4 week validation. Saving US${{savingUsdM}} m a year at steady state. Estimates only · not financial advice."
+    }
+  ]
+}

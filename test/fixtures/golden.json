@@ -1,0 +1,718 @@
+{
+  "fixtureVersion": "1.0.0",
+  "name": "Crestview Financial (spec 6.6)",
+  "defaults": {
+    "version": 1,
+    "overheadPct": 12,
+    "vendorMarginPct": 30,
+    "phVendorFactor": 1.5,
+    "thresholdPartner": 25,
+    "thresholdTwoCities": 75,
+    "thresholdHub": 300,
+    "functions": [
+      {
+        "functionId": "it",
+        "name": "IT & engineering",
+        "costFactor": 1.3,
+        "indiaCostK": 45,
+        "liveShare": 0.25,
+        "sortOrder": 1
+      },
+      {
+        "functionId": "data",
+        "name": "Data, analytics & AI",
+        "costFactor": 1.4,
+        "indiaCostK": 55,
+        "liveShare": 0.15,
+        "sortOrder": 2
+      },
+      {
+        "functionId": "fin",
+        "name": "Finance & accounting",
+        "costFactor": 1,
+        "indiaCostK": 30,
+        "liveShare": 0.15,
+        "sortOrder": 3
+      },
+      {
+        "functionId": "hr",
+        "name": "HR & payroll operations",
+        "costFactor": 0.95,
+        "indiaCostK": 27,
+        "liveShare": 0.2,
+        "sortOrder": 4
+      },
+      {
+        "functionId": "cs",
+        "name": "Customer operations",
+        "costFactor": 0.65,
+        "indiaCostK": 20,
+        "liveShare": 0.6,
+        "sortOrder": 5
+      },
+      {
+        "functionId": "risk",
+        "name": "Risk, compliance & legal ops",
+        "costFactor": 1.15,
+        "indiaCostK": 35,
+        "liveShare": 0.15,
+        "sortOrder": 6
+      },
+      {
+        "functionId": "proc",
+        "name": "Procurement & supply chain",
+        "costFactor": 0.95,
+        "indiaCostK": 28,
+        "liveShare": 0.15,
+        "sortOrder": 7
+      },
+      {
+        "functionId": "sales",
+        "name": "Sales & marketing ops",
+        "costFactor": 0.9,
+        "indiaCostK": 27,
+        "liveShare": 0.2,
+        "sortOrder": 8
+      }
+    ],
+    "countries": [
+      {
+        "countryCode": "us",
+        "name": "United States",
+        "avgCostK": 105,
+        "isVendorLocation": false
+      },
+      {
+        "countryCode": "uk",
+        "name": "United Kingdom",
+        "avgCostK": 85,
+        "isVendorLocation": false
+      },
+      {
+        "countryCode": "ca",
+        "name": "Canada",
+        "avgCostK": 88,
+        "isVendorLocation": false
+      },
+      {
+        "countryCode": "au",
+        "name": "Australia",
+        "avgCostK": 92,
+        "isVendorLocation": false
+      },
+      {
+        "countryCode": "de",
+        "name": "Germany / Western Europe",
+        "avgCostK": 95,
+        "isVendorLocation": false
+      },
+      {
+        "countryCode": "sg",
+        "name": "Singapore",
+        "avgCostK": 78,
+        "isVendorLocation": false
+      },
+      {
+        "countryCode": "ae",
+        "name": "UAE",
+        "avgCostK": 70,
+        "isVendorLocation": false
+      },
+      {
+        "countryCode": "jp",
+        "name": "Japan",
+        "avgCostK": 82,
+        "isVendorLocation": false
+      },
+      {
+        "countryCode": "in",
+        "name": "India",
+        "avgCostK": 30,
+        "isVendorLocation": true
+      },
+      {
+        "countryCode": "ph",
+        "name": "Philippines",
+        "avgCostK": 45,
+        "isVendorLocation": true
+      }
+    ],
+    "domainMix": [
+      {
+        "domain": "bfs",
+        "functionId": "it",
+        "shareOfEmployeesPct": 14,
+        "gccSharePct": 70
+      },
+      {
+        "domain": "bfs",
+        "functionId": "data",
+        "shareOfEmployeesPct": 4,
+        "gccSharePct": 60
+      },
+      {
+        "domain": "bfs",
+        "functionId": "fin",
+        "shareOfEmployeesPct": 5,
+        "gccSharePct": 60
+      },
+      {
+        "domain": "bfs",
+        "functionId": "hr",
+        "shareOfEmployeesPct": 2,
+        "gccSharePct": 55
+      },
+      {
+        "domain": "bfs",
+        "functionId": "cs",
+        "shareOfEmployeesPct": 18,
+        "gccSharePct": 55
+      },
+      {
+        "domain": "bfs",
+        "functionId": "risk",
+        "shareOfEmployeesPct": 6,
+        "gccSharePct": 40
+      },
+      {
+        "domain": "bfs",
+        "functionId": "proc",
+        "shareOfEmployeesPct": 1.5,
+        "gccSharePct": 50
+      },
+      {
+        "domain": "bfs",
+        "functionId": "sales",
+        "shareOfEmployeesPct": 3,
+        "gccSharePct": 45
+      },
+      {
+        "domain": "ins",
+        "functionId": "it",
+        "shareOfEmployeesPct": 12,
+        "gccSharePct": 70
+      },
+      {
+        "domain": "ins",
+        "functionId": "data",
+        "shareOfEmployeesPct": 4,
+        "gccSharePct": 60
+      },
+      {
+        "domain": "ins",
+        "functionId": "fin",
+        "shareOfEmployeesPct": 5,
+        "gccSharePct": 60
+      },
+      {
+        "domain": "ins",
+        "functionId": "hr",
+        "shareOfEmployeesPct": 2,
+        "gccSharePct": 55
+      },
+      {
+        "domain": "ins",
+        "functionId": "cs",
+        "shareOfEmployeesPct": 20,
+        "gccSharePct": 60
+      },
+      {
+        "domain": "ins",
+        "functionId": "risk",
+        "shareOfEmployeesPct": 5,
+        "gccSharePct": 40
+      },
+      {
+        "domain": "ins",
+        "functionId": "proc",
+        "shareOfEmployeesPct": 1.5,
+        "gccSharePct": 50
+      },
+      {
+        "domain": "ins",
+        "functionId": "sales",
+        "shareOfEmployeesPct": 3,
+        "gccSharePct": 45
+      },
+      {
+        "domain": "ret",
+        "functionId": "it",
+        "shareOfEmployeesPct": 6,
+        "gccSharePct": 70
+      },
+      {
+        "domain": "ret",
+        "functionId": "data",
+        "shareOfEmployeesPct": 2,
+        "gccSharePct": 60
+      },
+      {
+        "domain": "ret",
+        "functionId": "fin",
+        "shareOfEmployeesPct": 3,
+        "gccSharePct": 60
+      },
+      {
+        "domain": "ret",
+        "functionId": "hr",
+        "shareOfEmployeesPct": 2,
+        "gccSharePct": 50
+      },
+      {
+        "domain": "ret",
+        "functionId": "cs",
+        "shareOfEmployeesPct": 8,
+        "gccSharePct": 60
+      },
+      {
+        "domain": "ret",
+        "functionId": "risk",
+        "shareOfEmployeesPct": 1,
+        "gccSharePct": 30
+      },
+      {
+        "domain": "ret",
+        "functionId": "proc",
+        "shareOfEmployeesPct": 3,
+        "gccSharePct": 55
+      },
+      {
+        "domain": "ret",
+        "functionId": "sales",
+        "shareOfEmployeesPct": 4,
+        "gccSharePct": 50
+      },
+      {
+        "domain": "mfg",
+        "functionId": "it",
+        "shareOfEmployeesPct": 5,
+        "gccSharePct": 65
+      },
+      {
+        "domain": "mfg",
+        "functionId": "data",
+        "shareOfEmployeesPct": 1.5,
+        "gccSharePct": 60
+      },
+      {
+        "domain": "mfg",
+        "functionId": "fin",
+        "shareOfEmployeesPct": 3,
+        "gccSharePct": 60
+      },
+      {
+        "domain": "mfg",
+        "functionId": "hr",
+        "shareOfEmployeesPct": 2,
+        "gccSharePct": 50
+      },
+      {
+        "domain": "mfg",
+        "functionId": "cs",
+        "shareOfEmployeesPct": 3,
+        "gccSharePct": 50
+      },
+      {
+        "domain": "mfg",
+        "functionId": "risk",
+        "shareOfEmployeesPct": 1,
+        "gccSharePct": 30
+      },
+      {
+        "domain": "mfg",
+        "functionId": "proc",
+        "shareOfEmployeesPct": 4,
+        "gccSharePct": 55
+      },
+      {
+        "domain": "mfg",
+        "functionId": "sales",
+        "shareOfEmployeesPct": 2,
+        "gccSharePct": 45
+      },
+      {
+        "domain": "tech",
+        "functionId": "it",
+        "shareOfEmployeesPct": 35,
+        "gccSharePct": 60
+      },
+      {
+        "domain": "tech",
+        "functionId": "data",
+        "shareOfEmployeesPct": 6,
+        "gccSharePct": 60
+      },
+      {
+        "domain": "tech",
+        "functionId": "fin",
+        "shareOfEmployeesPct": 3,
+        "gccSharePct": 60
+      },
+      {
+        "domain": "tech",
+        "functionId": "hr",
+        "shareOfEmployeesPct": 2,
+        "gccSharePct": 55
+      },
+      {
+        "domain": "tech",
+        "functionId": "cs",
+        "shareOfEmployeesPct": 10,
+        "gccSharePct": 60
+      },
+      {
+        "domain": "tech",
+        "functionId": "risk",
+        "shareOfEmployeesPct": 1,
+        "gccSharePct": 35
+      },
+      {
+        "domain": "tech",
+        "functionId": "proc",
+        "shareOfEmployeesPct": 1,
+        "gccSharePct": 50
+      },
+      {
+        "domain": "tech",
+        "functionId": "sales",
+        "shareOfEmployeesPct": 6,
+        "gccSharePct": 45
+      },
+      {
+        "domain": "hls",
+        "functionId": "it",
+        "shareOfEmployeesPct": 8,
+        "gccSharePct": 65
+      },
+      {
+        "domain": "hls",
+        "functionId": "data",
+        "shareOfEmployeesPct": 3,
+        "gccSharePct": 60
+      },
+      {
+        "domain": "hls",
+        "functionId": "fin",
+        "shareOfEmployeesPct": 4,
+        "gccSharePct": 60
+      },
+      {
+        "domain": "hls",
+        "functionId": "hr",
+        "shareOfEmployeesPct": 2,
+        "gccSharePct": 55
+      },
+      {
+        "domain": "hls",
+        "functionId": "cs",
+        "shareOfEmployeesPct": 10,
+        "gccSharePct": 55
+      },
+      {
+        "domain": "hls",
+        "functionId": "risk",
+        "shareOfEmployeesPct": 4,
+        "gccSharePct": 40
+      },
+      {
+        "domain": "hls",
+        "functionId": "proc",
+        "shareOfEmployeesPct": 2,
+        "gccSharePct": 50
+      },
+      {
+        "domain": "hls",
+        "functionId": "sales",
+        "shareOfEmployeesPct": 3,
+        "gccSharePct": 45
+      },
+      {
+        "domain": "other",
+        "functionId": "it",
+        "shareOfEmployeesPct": 5,
+        "gccSharePct": 65
+      },
+      {
+        "domain": "other",
+        "functionId": "data",
+        "shareOfEmployeesPct": 1.5,
+        "gccSharePct": 60
+      },
+      {
+        "domain": "other",
+        "functionId": "fin",
+        "shareOfEmployeesPct": 3,
+        "gccSharePct": 60
+      },
+      {
+        "domain": "other",
+        "functionId": "hr",
+        "shareOfEmployeesPct": 2,
+        "gccSharePct": 50
+      },
+      {
+        "domain": "other",
+        "functionId": "cs",
+        "shareOfEmployeesPct": 3,
+        "gccSharePct": 50
+      },
+      {
+        "domain": "other",
+        "functionId": "risk",
+        "shareOfEmployeesPct": 1,
+        "gccSharePct": 30
+      },
+      {
+        "domain": "other",
+        "functionId": "proc",
+        "shareOfEmployeesPct": 4,
+        "gccSharePct": 55
+      },
+      {
+        "domain": "other",
+        "functionId": "sales",
+        "shareOfEmployeesPct": 2,
+        "gccSharePct": 45
+      }
+    ],
+    "shiftRules": [
+      {
+        "gapMinHours": 0,
+        "gapMaxHours": 4,
+        "basePct": 0
+      },
+      {
+        "gapMinHours": 4,
+        "gapMaxHours": 8,
+        "basePct": 8
+      },
+      {
+        "gapMinHours": 8,
+        "gapMaxHours": null,
+        "basePct": 18
+      }
+    ],
+    "coverageAddons": [
+      {
+        "coverage": "biz",
+        "addonPct": 0
+      },
+      {
+        "coverage": "ext",
+        "addonPct": 4
+      },
+      {
+        "coverage": "247",
+        "addonPct": 8
+      }
+    ]
+  },
+  "profile": {
+    "companyName": "Crestview Financial Group",
+    "businessDomain": "bfs",
+    "employees": 2400,
+    "hqCountry": "us",
+    "hqGapHours": 10.5,
+    "coverage": "ext",
+    "countries": [
+      {
+        "countryCode": "us",
+        "people": 2400
+      }
+    ],
+    "offshore": {
+      "kind": "vendor_india",
+      "functionId": "cs",
+      "vendorPeople": 250
+    },
+    "staffCostsUsdM": null,
+    "revenueValue": null
+  },
+  "settings": {
+    "domain": "bfs",
+    "coverage": "ext",
+    "overheadPct": 12,
+    "vendorMarginPct": 30,
+    "hqGapHours": 10.5,
+    "hqCountry": "us",
+    "staffCostScale": 1,
+    "sourceOverrides": {
+      "risk": {
+        "sourceKind": "own",
+        "sourceCountry": "uk"
+      },
+      "sales": {
+        "sourceKind": "own",
+        "sourceCountry": "ca"
+      }
+    }
+  },
+  "inputs": [
+    {
+      "functionId": "it",
+      "sourceKind": "own",
+      "sourceCountry": "us",
+      "people": 336,
+      "costOverrideK": null,
+      "sharePct": 70
+    },
+    {
+      "functionId": "data",
+      "sourceKind": "own",
+      "sourceCountry": "us",
+      "people": 96,
+      "costOverrideK": null,
+      "sharePct": 60
+    },
+    {
+      "functionId": "fin",
+      "sourceKind": "own",
+      "sourceCountry": "us",
+      "people": 120,
+      "costOverrideK": null,
+      "sharePct": 60
+    },
+    {
+      "functionId": "hr",
+      "sourceKind": "own",
+      "sourceCountry": "us",
+      "people": 48,
+      "costOverrideK": null,
+      "sharePct": 55
+    },
+    {
+      "functionId": "cs",
+      "sourceKind": "vendor",
+      "sourceCountry": "in",
+      "people": 250,
+      "costOverrideK": null,
+      "sharePct": 55
+    },
+    {
+      "functionId": "risk",
+      "sourceKind": "own",
+      "sourceCountry": "uk",
+      "people": 144,
+      "costOverrideK": null,
+      "sharePct": 40
+    },
+    {
+      "functionId": "proc",
+      "sourceKind": "own",
+      "sourceCountry": "us",
+      "people": 36,
+      "costOverrideK": null,
+      "sharePct": 50
+    },
+    {
+      "functionId": "sales",
+      "sourceKind": "own",
+      "sourceCountry": "ca",
+      "people": 72,
+      "costOverrideK": null,
+      "sharePct": 45
+    }
+  ],
+  "expected": {
+    "shiftAllowancePct": 22,
+    "rows": [
+      {
+        "functionId": "it",
+        "people": 336,
+        "costTodayK": 137,
+        "sharePct": 70,
+        "toIndia": 235,
+        "savingPct": 61,
+        "savingUsdM": 19.6,
+        "sourceKind": "own",
+        "sourceCountry": "us"
+      },
+      {
+        "functionId": "data",
+        "people": 96,
+        "costTodayK": 147,
+        "sharePct": 60,
+        "toIndia": 58,
+        "savingPct": 57,
+        "savingUsdM": 4.8,
+        "sourceKind": "own",
+        "sourceCountry": "us"
+      },
+      {
+        "functionId": "fin",
+        "people": 120,
+        "costTodayK": 105,
+        "sharePct": 60,
+        "toIndia": 72,
+        "savingPct": 67,
+        "savingUsdM": 5.1,
+        "sourceKind": "own",
+        "sourceCountry": "us"
+      },
+      {
+        "functionId": "hr",
+        "people": 48,
+        "costTodayK": 100,
+        "sharePct": 55,
+        "toIndia": 26,
+        "savingPct": 68,
+        "savingUsdM": 1.8,
+        "sourceKind": "own",
+        "sourceCountry": "us"
+      },
+      {
+        "functionId": "cs",
+        "people": 250,
+        "costTodayK": 29,
+        "sharePct": 55,
+        "toIndia": 138,
+        "savingPct": 14,
+        "savingUsdM": 0.56,
+        "sourceKind": "vendor",
+        "sourceCountry": "in"
+      },
+      {
+        "functionId": "risk",
+        "people": 144,
+        "costTodayK": 98,
+        "sharePct": 40,
+        "toIndia": 58,
+        "savingPct": 59,
+        "savingUsdM": 3.3,
+        "sourceKind": "own",
+        "sourceCountry": "uk"
+      },
+      {
+        "functionId": "proc",
+        "people": 36,
+        "costTodayK": 100,
+        "sharePct": 50,
+        "toIndia": 18,
+        "savingPct": 68,
+        "savingUsdM": 1.2,
+        "sourceKind": "own",
+        "sourceCountry": "us"
+      },
+      {
+        "functionId": "sales",
+        "people": 72,
+        "costTodayK": 79,
+        "sharePct": 45,
+        "toIndia": 32,
+        "savingPct": 60,
+        "savingUsdM": 1.5,
+        "sourceKind": "own",
+        "sourceCountry": "ca"
+      }
+    ],
+    "totals": {
+      "people": 1102,
+      "toIndia": 637,
+      "costTodayUsdM": 108.1,
+      "savingUsdM": 37.9,
+      "savingPct": 58,
+      "readinessBand": "hub",
+      "sites": 2
+    }
+  }
+}

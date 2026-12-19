@@ -1,0 +1,76 @@
+{
+  "companyName": {
+    "value": "Acme Widgets",
+    "sourceUrl": "https://acme-widgets.example/about",
+    "sourceTitle": "About Acme",
+    "confidence": "High"
+  },
+  "businessDomain": {
+    "value": "mfg",
+    "sourceUrl": "https://acme-widgets.example",
+    "sourceTitle": "Acme home",
+    "confidence": "Medium"
+  },
+  "hqCity": {
+    "value": "Chicago",
+    "sourceUrl": null,
+    "sourceTitle": "Company footprint",
+    "confidence": "Medium"
+  },
+  "hqCountry": {
+    "value": "us",
+    "sourceUrl": null,
+    "sourceTitle": "Company footprint",
+    "confidence": "High"
+  },
+  "hqTz": {
+    "value": "US Central (UTC−6)",
+    "sourceUrl": null,
+    "sourceTitle": null,
+    "confidence": "Medium"
+  },
+  "hqGapHours": {
+    "value": 11.5,
+    "unit": "hours",
+    "confidence": "Medium"
+  },
+  "revenue": {
+    "value": 420000000,
+    "year": 2024,
+    "unit": "USD",
+    "sourceUrl": null,
+    "sourceTitle": "Press release",
+    "confidence": "Low"
+  },
+  "revenueCurrency": {
+    "value": "USD",
+    "confidence": "High"
+  },
+  "opex": null,
+  "staffCosts": null,
+  "employees": {
+    "value": 1800,
+    "unit": "people",
+    "sourceUrl": null,
+    "sourceTitle": "Careers page",
+    "confidence": "Medium"
+  },
+  "countries": [
+    {
+      "countryCode": "us",
+      "tzName": "US Central (UTC−6)",
+      "gapHours": 11.5,
+      "people": 1400
+    },
+    {
+      "countryCode": "uk",
+      "tzName": "UK (UTC+0)",
+      "gapHours": 5.5,
+      "people": 400
+    }
+  ],
+  "offshore": {
+    "kind": "none",
+    "confidence": "Medium"
+  }
+}

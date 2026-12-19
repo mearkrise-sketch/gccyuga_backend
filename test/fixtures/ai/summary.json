@@ -1,0 +1,3 @@
+{
+  "template": "# {{companyName}}: a two-city GCC in India makes sense\n\n## The case\n\n{{toIndia}} roles could move to your own capability centre in India over three years, saving US${{savingUsdM}} m a year at steady state ({{savingPctRounded}}% on the work that moves). Readiness band: {{readinessBand}}.\n\n## Why it fits\n\nScale of {{toIndia}} roles across the functions in scope supports {{sites}} India site(s). People in scope today: {{people}}.\n\n## Safeguards and next step\n\nA 3–4 week validation confirms headcount and costs. Estimates only — not financial advice.\n"
+}
